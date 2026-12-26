@@ -1,0 +1,4 @@
+# G0 — evaluación OSS (pendiente)
+Candidatos: https://owasp.org/projects/threatatlas/ (localizar repositorio real, no confundir página OWASP con código); https://github.com/Threagile/threagile ; https://github.com/iriusrisk/startleft ; https://github.com/iriusrisk/OpenThreatModel ; https://github.com/OWASP/threat-dragon ; https://github.com/OWASP/pytm .
+Registrar URL, commit, licencia SPDX, dependencias, última actividad, CVE, instrucciones y resultado de instalación aislada. Probar diagrama, importación, reglas, persistencia, RBAC, exportación y API/MCP. No dar por existentes capacidades sin prueba.
+Ponderación 0–5: cobertura MVP 30%, extensibilidad 20%, seguridad 20%, mantenimiento 15%, coste de adaptación 15%. Licencia compatible y ausencia de bloqueos críticos son condiciones eliminatorias. Comparar fork, composición y core propio; estimar esfuerzo y deuda. ADR-001 requiere aprobación humana. No reutilizar XML de IriusRisk sin permiso comprobado.
