@@ -1,0 +1,3 @@
+# AGENTS.md
+
+Usar OpenSpec como contrato. Leer proposal, design, tasks y todos los delta specs antes de editar. No marcar tareas sin evidencia. Crear ramas y PR pequeños, vincular IDs de requisitos y pruebas. No archivar sin aceptación humana y validación estricta. No copiar código ni catálogos sin licencia compatible. No introducir secretos, datos reales, tokens o configuraciones privadas. No desplegar, reiniciar servicios ni cambiar DNS sin autorización explícita. G0 y ADR-001 deben aprobarse antes de implementar. Si un requisito cambia, actualizar primero la propuesta y escenarios. Ejecutar pruebas negativas, revisión de dependencias y seguridad. Registrar bloqueos y decisiones en ADR. No simular resultados de pruebas.

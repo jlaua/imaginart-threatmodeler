@@ -1,0 +1,10 @@
+schema: spec-driven
+context: |
+  Imaginart ThreatModeler. MVP de 13 capacidades.
+  Especificaciones en español; identificadores estables.
+  Repositorio público, datos sintéticos exclusivamente.
+rules:
+  specs:
+    - Usar SHALL y escenarios verificables.
+  tasks:
+    - Vincular tareas a requisitos y evidencias de prueba.
